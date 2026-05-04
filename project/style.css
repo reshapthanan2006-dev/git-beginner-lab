@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #4B5563 50%, #6B7280 55%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #6B7280;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+
+.header {
+    background: linear-gradient(135deg, #1F2937 100%, #A0AEC0 );
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.balance {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.income-expense {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.money {
+    text-align: center;
+}
+
+.money h4 {
+    font-size: 14px;
+    color: #4B5563;
+    margin-bottom: 5px;
+}
+
+.money-plus {
+    color: #2ecc71;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.money-minus {
+    color: #e74c3c;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.form-container {
+    padding: 20px;
+}
+
+.form-control {
+    margin-bottom: 15px;
+}
+
+.form-control label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #555;
+}
+
+.form-control input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border 0.3s;
+}
+
+.form-control input:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.form-control small {
+    color: #666;
+    font-size: 12px;
+}
+
+.btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #4A5568 100%, #A0AEC0 0%);
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(10px);
+}
+
+.btn:active {
+    transform: translateY(110);
+}
+
+.history {
+    padding: 20px;
+}
+
+.history h3 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.list {
+    list-style: none;
+}
+
+.list li {
+    background: #f8f9fa;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-right: 5px solid;
+    animation: slideIn 0.3s ease;
+}
+
+
+
+.list li.plus {
+    border-right-color: #2ecc71;
+}
+
+.list li.minus {
+    border-right-color: #e74c3c;
+}
+
+.delete-btn {
+    background: #BF360C;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.delete-btn:hover {
+    background: #b9240a;
+}
+
+.empty-msg {
+    text-align:left;
+    color: #ce2929;
+    padding: 2220px;
+}
+
